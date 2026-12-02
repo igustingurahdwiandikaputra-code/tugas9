@@ -2,6 +2,8 @@
 
 Repository ini merupakan dokumentasi dan implementasi tugas **Pertemuan 09 – Transformasi Data** pada mata kuliah **Akuisisi dan Manajemen Data (BIFP-243)**, Program Studi Informatika, INSTIKI.
 
+Nama : I Gusti Ngurah Dwi Andika Putra
+
 Proyek ini berfokus pada proses transformasi dataset transaksi tiket event budaya di Bali untuk menghasilkan data yang lebih konsisten, terstruktur, dan siap digunakan dalam analisis lebih lanjut.
 
 ---
